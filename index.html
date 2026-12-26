@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>막차요정 개인정보처리방침</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+    line-height: 1.7; max-width: 760px; margin: 0 auto; padding: 24px 18px 64px;
+    color: #1a1a2e; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6f0; background: #0b132b; } a { color: #8ab4ff; } }
+  h1 { font-size: 1.6rem; margin-bottom: .2em; }
+  h2 { font-size: 1.2rem; margin-top: 1.8em; border-bottom: 1px solid rgba(128,128,128,.3); padding-bottom: .2em; }
+  h3 { font-size: 1.05rem; margin-top: 1.2em; }
+  .meta { color: #888; font-size: .9rem; margin-bottom: 1.5em; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: .95rem; }
+  th, td { border: 1px solid rgba(128,128,128,.35); padding: 8px 10px; text-align: left; }
+  th { background: rgba(128,128,128,.12); }
+  code { background: rgba(128,128,128,.15); padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+  .note { background: rgba(242,193,78,.14); border-left: 4px solid #F2C14E; padding: 12px 14px; border-radius: 6px; margin-top: 2em; font-size: .92rem; }
+  a { color: #2a52be; }
+</style>
+</head>
+<body>
+<h1>막차요정 개인정보처리방침</h1>
+<p class="meta">시행일: 2026-12-26</p>
+
+<p>막차요정(이하 "앱")는 이용자의 개인정보를 소중히 다룹니다. 본 방침은 앱이 어떤 정보를
+어떻게 사용하는지 설명합니다. <strong>앱은 자체 계정·서버가 없습니다.</strong> 앱이 직접 식별정보를
+수집하지는 않지만, 무료 제공을 위해 <strong>Google AdMob 광고</strong>를 사용하며 이때 광고 식별자가
+쓰입니다(아래 3항 참조).</p>
+
+<h2>1. 기기 내에만 저장되는 정보</h2>
+<p>다음 정보는 이용자 기기에만(앱 내부 저장소, DataStore) 저장되며 외부로 전송되지 않습니다.</p>
+<ul>
+  <li>등록한 출발지·도착지(역 이름, 좌표), 준비 버퍼·사전 경보·도보 보정 값, 수동 막차 시각, 공휴일 토글.</li>
+</ul>
+<p>앱 삭제 시 함께 삭제됩니다.</p>
+
+<h2>2. 제3자(ODsay)로 전송되는 정보</h2>
+<p>막차 경로·시간표 계산을 위해, 아래 정보가 대중교통 API 제공자 <strong>ODsay</strong>(㈜오디세이)로 전송됩니다.</p>
+<ul>
+  <li>출발지·도착지 좌표(위도/경도), "지금 여기서 집까지" 사용 시 <strong>현재 위치 좌표</strong>.</li>
+  <li>전송 목적: 경로 검색 및 지하철 시간표 조회. 전송된 좌표는 ODsay의 처리방침을 따릅니다.</li>
+  <li>좌표에는 이름·연락처 등 식별정보가 포함되지 않습니다.</li>
+  <li>ODsay 처리방침: <a href="https://lab.odsay.com">https://lab.odsay.com</a> (이용약관/개인정보 항목 참조)</li>
+</ul>
+
+<h2>2-1. 날씨 반영(선택, 기본 꺼짐)</h2>
+<p>설정에서 <strong>'날씨 반영(비·눈)'을 켠 경우에만</strong> 비/눈에 따른 도보 여유 안내를 위해 아래가 전송됩니다.</p>
+<ul>
+  <li>출발지 좌표(위도/경도)가 날씨 API 제공자 <strong>Open-Meteo</strong>(open-meteo.com)로 전송됩니다.</li>
+  <li>전송 목적: 현재 날씨(강수·날씨코드) 조회. API 키·계정 없이 호출하며, 좌표에 식별정보는 포함되지 않습니다.</li>
+  <li>기능을 끄면(기본값) 날씨 전송은 전혀 일어나지 않습니다.</li>
+  <li>Open-Meteo 처리방침: <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a></li>
+</ul>
+
+<h2>3. 광고 (AdMob · Google)</h2>
+<p>무료 제공을 위해 홈·설정 화면 하단에 Google <strong>AdMob</strong> 배너 광고를 표시합니다.</p>
+<ul>
+  <li>광고 노출·측정을 위해 Google이 <strong>광고 식별자(Advertising ID)</strong>, 기기 정보, 대략적 위치,
+      앱 이용 정보 등을 수집·처리할 수 있습니다(제3자: Google). 상세는 Google 광고 정책을 따릅니다.</li>
+  <li>EEA 등 동의가 필요한 지역에서는 <strong>동의 양식(UMP)</strong>으로 동의를 받은 뒤 개인화 광고가 제공됩니다.</li>
+  <li>광고는 <strong>홈·설정 화면 하단에만</strong> 표시하며, "지금 출발" 알림·알림 화면에는 넣지 않습니다.</li>
+  <li>이용자는 기기 설정의 '광고 개인설정 재설정/선택 해제'로 맞춤광고를 끌 수 있고,
+      향후 '개발자 후원'으로 광고 자체를 제거할 수 있습니다.</li>
+  <li>Google 광고 정책: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></li>
+</ul>
+<h3>수집하지 않는 것</h3>
+<ul>
+  <li>앱 자체는 이름·이메일·전화번호 등 식별정보를 <strong>직접 수집하지 않습니다</strong>(자체 계정·서버 없음).</li>
+  <li>위치 이력 저장·추적 — <strong>하지 않음</strong>(현위치는 요청 시 1회 조회해 계산에만 사용, 저장 안 함).</li>
+</ul>
+
+<h2>4. 권한 사용 목적</h2>
+<table>
+  <thead><tr><th>권한</th><th>목적</th><th>비고</th></tr></thead>
+  <tbody>
+    <tr><td>알림(POST_NOTIFICATIONS)</td><td>"지금 출발" 등 알림 표시</td><td>필수</td></tr>
+    <tr><td>정확한 알람(USE_EXACT_ALARM/SCHEDULE_EXACT_ALARM)</td><td>막차 기준 정확한 시각 알림</td><td>필수</td></tr>
+    <tr><td>위치(ACCESS_COARSE/FINE_LOCATION)</td><td>"지금 여기서 집까지" 현위치 계산</td><td>선택(미허용 시 해당 기능만 제한)</td></tr>
+    <tr><td>부팅 완료 수신(RECEIVE_BOOT_COMPLETED)</td><td>재부팅 후 알람 재등록</td><td>필수</td></tr>
+    <tr><td>인터넷(INTERNET)</td><td>ODsay API 호출, 광고 로드, (선택)날씨 조회</td><td>필수</td></tr>
+    <tr><td>광고 ID(com.google.android.gms.permission.AD_ID)</td><td>AdMob 광고 노출·측정</td><td>광고용</td></tr>
+  </tbody>
+</table>
+
+<h2>5. 보관 및 파기</h2>
+<ul>
+  <li>기기 내 설정은 이용자가 앱을 삭제하거나 설정을 지우면 파기됩니다.</li>
+  <li>앱은 서버 보관본을 두지 않습니다.</li>
+</ul>
+
+<h2>6. 아동</h2>
+<p>만 14세 미만을 특정 대상으로 하지 않으며, 아동 정보를 수집하지 않습니다.</p>
+
+<h2>7. 변경 고지</h2>
+<p>방침이 변경되면 앱 업데이트 및 본 문서로 고지합니다.</p>
+
+<h2>8. 문의</h2>
+<ul>
+  <li>연락처: <a href="mailto:gotworld123456789@gmail.com">gotworld123456789@gmail.com</a></li>
+</ul>
+
+</body>
+</html>
